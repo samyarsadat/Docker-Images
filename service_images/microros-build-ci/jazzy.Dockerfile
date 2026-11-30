@@ -12,7 +12,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 # renovate: depName=micro-ros-setup packageName=https://github.com/micro-ROS/micro_ros_setup currentValue=jazzy
-ARG UROS_SETUP_COMMIT=010551b708a834aa8c362c93f39e2a7b0140d3ea
+ARG UROS_SETUP_COMMIT=b8830062d221a8b4cb5ad470b47abafdf7a9496f
 
 # Install micro-ROS setup
 ARG UROS_SETUP_TMP=/micro-ros-setup/tmp
