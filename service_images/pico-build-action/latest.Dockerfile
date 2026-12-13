@@ -3,4 +3,4 @@
 # Licensed under the MIT license
 # This image is retained for backwards compatibility
 
-FROM samyarsadat/service_images:pico-sdk-ci-latest@sha256:c9e1f26a32314cbd211212572364e62c99cedbb69b756a72928b8fb2199ef65c
+FROM samyarsadat/service_images:pico-sdk-ci-latest@sha256:04095948e80872703aca3e0e2acaa8b3896aa479ecbf8b087b221c4bbca07ccf
