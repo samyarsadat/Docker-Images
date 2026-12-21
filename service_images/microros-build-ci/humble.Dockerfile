@@ -12,7 +12,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 # renovate: depName=micro-ros-setup packageName=https://github.com/micro-ROS/micro_ros_setup currentValue=humble
-ARG UROS_SETUP_COMMIT=99757720fdf33031a41288d8b69c7c0356f2db64
+ARG UROS_SETUP_COMMIT=44ea1c6ad07e09cf56fe367bacbe409a09564d19
 
 # Install micro-ROS setup
 ARG UROS_SETUP_TMP=/micro-ros-setup/tmp
