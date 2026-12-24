@@ -2,7 +2,7 @@
 # Copyright 2026 Samyar Sadat Akhavi
 # Licensed under the MIT license
 
-FROM ros:humble@sha256:a18afd4a42ad603579d03b9012385dfeaf2e848423f0a6c41699766e7849c86c
+FROM ros:humble@sha256:c9216ad36f6d7c69994cb192df28f6d325766dc2e0851f0c2809f438d7e5c221
 
 # Install required packages
 RUN apt-get update \
