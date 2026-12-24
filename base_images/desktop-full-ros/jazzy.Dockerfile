@@ -2,7 +2,7 @@
 # Copyright 2025-2026 Samyar Sadat Akhavi
 # Licensed under the MIT license
 
-FROM osrf/ros:jazzy-desktop-full@sha256:ae7ad3ac243da1dfd8bd402a2fa08e149ffbf7a385013bd8ef798d0800accdc8
+FROM osrf/ros:jazzy-desktop-full@sha256:3ac8610dc059107600048762fd1d0b4d46edb3d25dee647f43f1624652207406
 
 # Install required packages
 RUN apt-get update \
