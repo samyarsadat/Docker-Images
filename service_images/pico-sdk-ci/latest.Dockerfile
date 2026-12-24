@@ -4,6 +4,9 @@
 
 FROM ubuntu:resolute@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
+# Set locale
+ENV LANG=C.UTF-8
+
 # renovate: depName=pico-sdk packageName=https://github.com/raspberrypi/pico-sdk currentValue=master
 ARG PICO_SDK_COMMIT=079c6f39023649b154152db30f1d781e884879bc
 # renovate: depName=picotool packageName=https://github.com/raspberrypi/picotool currentValue=master

@@ -4,6 +4,9 @@
 
 FROM ubuntu:jammy@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f
 
+# Set locale
+ENV LANG=C.UTF-8
+
 # Install required packages
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
