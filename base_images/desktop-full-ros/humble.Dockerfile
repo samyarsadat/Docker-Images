@@ -2,7 +2,7 @@
 # Copyright 2024-2026 Samyar Sadat Akhavi
 # Licensed under the MIT license
 
-FROM osrf/ros:humble-desktop-full@sha256:1db1e4e941d4f77fab55bcd479158a75273329335e86ec468bff280859e8178c
+FROM osrf/ros:humble-desktop-full@sha256:b8215c6fb597a448b3da67b1beed7b92a8ac1f5de91b817a1e43458d84cefb5d
 
 # Install required packages
 RUN apt-get update \
